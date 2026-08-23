@@ -1,0 +1,9 @@
+product_id,warehouse_id,snapshot_date,quantity_on_hand,quantity_reserved
+P001,WH-KL,2026-08-20,120,8
+P002,WH-KL,2026-08-20,16,2
+P003,WH-SG,2026-08-20,45,3
+P004,WH-SG,2026-08-20,5,1
+P005,WH-KL,2026-08-20,68,4
+P006,WH-SG,2026-08-20,21,2
+P007,WH-KL,2026-08-20,93,7
+P008,WH-SG,2026-08-20,10,1

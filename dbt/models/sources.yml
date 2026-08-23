@@ -1,0 +1,27 @@
+version: 2
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: customers
+      - name: orders
+      - name: order_items
+      - name: campaign_spend
+      - name: support_tickets
+      - name: product_catalog
+      - name: inventory_snapshot
+models:
+  - name: stg_customers
+    columns: [{name: customer_id, tests: [not_null, unique]}]
+  - name: stg_orders
+    columns: [{name: order_id, tests: [not_null, unique]}, {name: customer_id, tests: [not_null]}]
+  - name: stg_order_items
+    columns: [{name: order_item_id, tests: [not_null, unique]}]
+  - name: stg_campaign_spend
+    tests: [{unique_combination: {combination_of_columns: [campaign_id, spend_date]}}]
+  - name: stg_support_tickets
+    columns: [{name: ticket_id, tests: [not_null, unique]}]
+  - name: stg_product_catalog
+    columns: [{name: product_id, tests: [not_null, unique]}]
+  - name: stg_inventory_snapshot
+    tests: [{unique_combination: {combination_of_columns: [product_id, warehouse_id, snapshot_date]}}]

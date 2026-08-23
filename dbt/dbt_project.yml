@@ -1,0 +1,12 @@
+name: retailpulse
+version: 1.0.0
+config-version: 2
+profile: retailpulse
+model-paths: [models]
+test-paths: [tests]
+models:
+  retailpulse:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

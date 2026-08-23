@@ -1,0 +1,9 @@
+product_id,product_name,category,unit_cost,list_price,updated_at
+P001,Everyday Tee,Apparel,7.00,19.99,2026-08-20T00:00:00Z
+P002,Canvas Tote,Accessories,4.00,14.99,2026-08-20T00:00:00Z
+P003,Travel Mug,Home,8.00,24.99,2026-08-20T00:00:00Z
+P004,Desk Lamp,Home,18.00,49.99,2026-08-20T00:00:00Z
+P005,Running Cap,Accessories,5.00,17.99,2026-08-20T00:00:00Z
+P006,Zip Hoodie,Apparel,16.00,44.99,2026-08-20T00:00:00Z
+P007,Water Bottle,Home,6.00,18.99,2026-08-20T00:00:00Z
+P008,Weekender Bag,Accessories,25.00,69.99,2026-08-20T00:00:00Z
